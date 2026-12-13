@@ -40,6 +40,7 @@ INSTALLED_APPS = [
      # StitchFlow apps
     'core',
     'buyers',
+    'factories',
 ]
 
 MIDDLEWARE = [
